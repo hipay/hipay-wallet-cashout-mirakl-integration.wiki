@@ -1,1 +1,1 @@
-[HiPay](https://www.hipay.com) provides a new generation of payment platform optimized for todays’ e-tailers.
+Should you need help in integrating our softwares, [please click here to contact HiPay’s Business IT Services for technical support](http://help.hipay.com).
