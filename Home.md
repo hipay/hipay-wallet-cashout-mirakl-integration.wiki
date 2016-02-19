@@ -5,6 +5,9 @@
 ## Preamble
 The **HiPay Wallet cash-out integration for Mirakl** intends to facilitate cash-out operations between HiPay and the Mirakl marketplace solution. Note that this software is a turnkey integration of the [HiPay Wallet cash-out connector for Mirakl](https://github.com/hipay/hipay-wallet-cashout-mirakl), which is useless alone and needs to be integrated. In most cases, you won't need to integrate the connector yourself. So unless you have specific needs, you're at the right place.
 
+## Objective
+This integration is a standalone application software that will, once set up, handle cash-out operations. This is done by automatically retrieving the payment orders from Mirakl and sending them to HiPay for withdrawal both to the merchants and marketplace operator bank accounts. 
+
 ## Table of contents
 1. [[Prerequisite and recommendations]]
 2. [[Installation]]
