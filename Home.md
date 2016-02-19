@@ -1,9 +1,9 @@
 [[images/header.jpg]]
 
-This is an example integration of the HiPay-Mirakl Cashout Connector.
-This was made for a quick and easy set up of the cashout operations
-without the need for a developer to intervene (or reducing this intervention at a minimum)
+# Preamble
+The **HiPay Wallet cash-out integration for Mirakl** intends to facilitate cash-out operations between HiPay and the Mirakl marketplace solution. Note that this software is a turnkey integration of the [HiPay Wallet cash-out connector for Mirakl](https://github.com/hipay/hipay-wallet-cashout-mirakl), which is useless alone and needs to be integrated. In most cases, you won't need to integrate the connector yourself. So unless you have specific needs, you're at the right place.
 
+# Table of contents
 1. [[Prerequisite and recommendations]]
 2. [[Installation]]
 3. [[Parameters]]
