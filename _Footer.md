@@ -1,1 +1,0 @@
-[[images/logo_gray.png]]
