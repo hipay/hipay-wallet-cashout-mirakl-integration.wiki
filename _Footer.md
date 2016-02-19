@@ -1,1 +1,1 @@
-[[images/logo.png]]
+[[images/logo_gray.png]]
