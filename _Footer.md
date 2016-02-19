@@ -1,0 +1,1 @@
+[HiPay](https://www.hipay.com) provides a new generation of payment platform optimized for todays’ e-tailers.
