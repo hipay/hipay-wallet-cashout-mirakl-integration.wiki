@@ -1,4 +1,4 @@
-![alt text](images/header.jpg)
+[[images/header.jpg]]
 
 This is an example integration of the HiPay-Mirakl Cashout Connector.
 This was made for a quick and easy set up of the cashout operations
