@@ -5,14 +5,14 @@ Please note that default values for command line arguments/parameters are define
 
 There are 3 main commands that need to be run automatically by relying on cron jobs:
 
-- [Vendor processing](#Vendor-processing)
-- [Cash-out generation](#Cash-out-generation)
-- [Cash-out processing](#Cash-out-processing)
+- [Vendor processing](#vendor-processing)
+- [Cash-out generation](#cash-out-generation)
+- [Cash-out processing](#cash-out-processing)
 
 There are also two debug commands that do not need to be run using a *cron* job:
 
-- [Listing Wallet accounts](#Listing-Wallet-accounts)
-- [Getting bank information](#Getting-bank-information)
+- [Listing Wallet accounts](#listing-wallet-accounts)
+- [Getting bank information](#getting-bank-information)
 
 # Available commands
 
