@@ -1,13 +1,19 @@
 The following table describes the data in `parameters.yml`. Of course, the user you run the command with should have write access to all the paths you use in this file.
 
-## Mirakl
+# Parameters categories
+
+## Mirakl web service
 
 | Name | Type | Default value | Description
 |------|:----:|:-------------:|------------
-| `mirakl.frontKey`     	    |         	                    |               	                                    | Mirakl API Shop key.Provided by Mirakl
+| `mirakl.frontKey`     	    |  String       	                    |               	                                    | Mirakl API Shop key.Provided by Mirakl
 | `mirakl.shopKey`      	    | String	                          	  |               	                                    | Mirakl API Shop key.Provided by Mirakl
 | `mirakl.operatorKey` 	        | String  	                    |               	                                    | Mirakl API Operator key.Provided by Mirakl
-| Mirakl cycles                 |       	                    |          	  |               	                                    |
+
+## Mirakl cycles
+
+| Name | Type | Default value | Description
+|------|:----:|:-------------:|------------
 | `cycle.days`                  | Array 	                    |[1, 11, 21]                                          | Array of days (1 to 28) on which the cycle is run in the month
 | `cycle.hour`                  | Integer	                    |0               	                                    | Hour on which the cycle is run
 | `cycle.minute`                | Integer	                    |0               	                                    | Minute on which the cycle is run
@@ -88,6 +94,8 @@ The following table describes the data in `parameters.yml`. Of course, the user 
 | `default.zip.path`            | String	                    |/tmp/documents.zip               	                | Default path to save the downloaded zip file
 | `default.ftp.path`            | String	                    |/               	                                    | Default path to the folder containing the shops’ documents on the remote server
 | `log.file.path`               | String	                    |/var/log/hipay.log               	                | Path to the log file
+
+# Labels
 
 Labels give a description of the transaction (transfer or withdraw) and appear on the account statement.
 For label parameters (label.public, label.private, label.withdraw), the following placeholder strings can be used, which will be replaced before sending the data to HiPay.

@@ -1,34 +1,43 @@
-# General
-- The `config/parameters.yml` file must be a YAML file with one top key named “parameters”.
-A default example can be seen in the `config/parameters.yml.dist` file.
--The parameters.yml file should not be committed or transmitted to any third party.
-- For more information about the inner workings, do not hesitate to see the repository of the library
+# Objective
 
-# System
-- You must have at least PHP 5.3.9. The library has dependencies who need PHP at least at this version.
-- You should have and use composer. It is the best way to install the library or the integration.
-- You should use MySQL. Even though the integration should function with most RDBMSs (thanks to Doctrine),
- it was only tested with MySQL 5.5.
-- A web server is required, with a URL accessible by HiPay
-with the HTTP verb POST so that server-to-server notifications can be sent by HiPay.
-It can be Apache, Nginx or any other choice, as long as the other mandatory requirements are met.
+This integration intends to facilitate cash-out operations between HiPay and Mirakl.
 
-# HiPay
-- You must have a technical account before starting.
-This is the wallet receiving all the money coming from the customer orders and subsequent payments.
-- You must create the operator wallet beforehand.
-You need a email who will not be used for another shop of the marketplace.
-This email is should be the professional email of the marketplace operator.
-For this you will need assistance from HiPay.
-- A good understanding of APIs for cash-out transactions may be useful:
-please refer to the HiPay Marketplace - APIs overview guide.
-- Some operations require HiPay’s assistance: please contact HiPay’s
-Business IT Services for technical support at [http://help.hipay.com](http://help.hipay.com).
-- You have to provide the FTP. You have to give the connection information to HiPay for them to retrieve the documents
+# Stakeholders
 
-# Mirakl
-- Even though Mirakl do not enforce the filling of the phone number, it must be completed to create a HiPay Wallet.
-- Even though Mirakl only enforce the filling of the IBAN and the BIC in the banking information section, all form fields must be completed to add the banking information to HiPay.
-- You should use only alphanumeric characters for the fields especially for banking information. This is an HiPay limitation as they only accept this category of characters.
-- The version of the API should be at least 3. I cannot warrant the behavior for an earlier version.
-- Should the API version be higher, as long as the concerned API called remain retro compatible, there should not be any problem.
+| **Name** | **Nature** | **Description** |
+| --- | --- | --- |
+| HiPay | Third-party and web service provider | Payment solution handling payment processing between the operator and the different shops available on your marketplace |
+| Mirakl | Third-party and web service provider | Marketplace solution handling the shops, with a read-only web service |
+| Cron | System service | Unix task scheduler, which may be replaced by a Windows alternative if needed (not tested with Windows) |
+| Integrator | Human | The developer, who wishes to easily interface HiPay and Mirakl |
+
+# Prerequisites and recommendations
+
+## General
+
+- The config/parameters.yml file must be a YAML file with one top key named "parameters". A default example can be seen in the config/parameters.yml.dist file.
+- The parameters.yml file should not be committed or transmitted to any third party.
+
+## System
+
+- You must have at least PHP 5.3.9. The library has dependencies that need at least this version of PHP.
+- You should have Composer, which is the best way to install the library or do the integration.
+- You should use MySQL. Even though the integration should function with most RDBMSs, it was only tested with MySQL 5.5 through Doctrine.
+- A web server is required, with a URL accessible by HiPay with the HTTP verb POST so that server-to-server notifications can be sent by HiPay. It can be Apache, Nginx or any other choice, as long as the other mandatory requirements are met.
+
+## Mirakl
+
+- Each shop must have a unique email address, as a HiPay Wallet account is created with and tied to an email address.
+- Even though Mirakl does not require filling in the phone number section, it must be completed to create a HiPay Wallet account.
+- Even though Mirakl only requires filling in the IBAN and the BIC in the banking information section, all form fields must be completed to provide banking information to HiPay.
+- Only alphanumeric characters should be used for filling in the fields, especially for banking information, as HiPay only accepts this category of characters.
+- The version of the API should be at least 3.\*.\*.
+- Should the API version be higher, as long as the concerned API being called remains backwards compatible, there won't be any problem.
+
+## HiPay
+
+- Some operations require HiPay's assistance: please contact HiPay's Business IT Services       for technical support at [http://help.hipay.com](http://help.hipay.com).
+- A HiPay Wallet account for the operator must be created beforehand. An email address that will not be used for another shop on the marketplace is required.
+- A good understanding of APIs for cash-out transactions may be useful: please refer to the HiPay Marketplace - APIs overview guide.
+
+

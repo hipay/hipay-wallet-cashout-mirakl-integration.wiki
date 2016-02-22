@@ -105,9 +105,6 @@ This command should be run when you have payments you want to transfer to your s
 
 	30 2 1,11,21 * * path/to/bin/console vendor:process `date +%Y-%m-%d`
 
-The following commands are not included in the full cashout process but may be useful for debugging :
-You need to have debug at true to see something
-
 ## Listing Wallet accounts
 
 ### Command call
@@ -115,14 +112,14 @@ You need to have debug at true to see something
 	bin/console vendor:wallet:list
 
 ### Execution
-1. Retrieve from HiPay the wallet associated with a merchant group id (associated with an entity)
-2. Display them in a table
+1. Retrieves from HiPay the wallet associated with a merchant group id (associated with an entity)
+2. Displays them in a table
 
 ### Arguments
 
 |Name       |Type | Required | Description                           |
 |-----------|-----|----------|---------------------------------------|
-|merchantGroupId  |Integer |✗         |a merchant group id for fetching the wallets                   |
+|merchantGroupId  |Integer | No       |A merchant group id for fetching the wallets                   |
 
 ### Options
 
@@ -138,7 +135,7 @@ This command doesn’t have any option.
 ### Argument
 |Name       |Type | Required | Description                           |
 |-----------|-----|----------|---------------------------------------|
-|hipayId  |Integer |✓         |The wallet id from which we fetch the bank information              |
+|hipayId  |Integer | Yes      |The wallet id from which we fetch the bank information              |
 
 ### Option
 This command doesn’t have any option.
