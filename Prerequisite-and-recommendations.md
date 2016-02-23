@@ -41,4 +41,4 @@ This integration intends to facilitate cash-out operations between HiPay and Mir
 - A good understanding of APIs for cash-out transactions may be useful: please refer to the HiPay Marketplace - APIs overview guide.
 
 # Next step
-Go to the next section: [[Installation]]
+When you're done with this part, go to the next section: [[Installation]]
