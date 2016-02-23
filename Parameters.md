@@ -1,4 +1,4 @@
-The following table describes the data in `parameters.yml`. Of course, the user you run the command with should have write access to all the paths you use in this file.
+The following table describes the data in `parameters.yml`. The user you run the commands with should have write access to all the paths you use in this file.
 
 # Parameters categories
 

@@ -1,6 +1,6 @@
 # Objective
 
-This integration intends to facilitate cash-out operations between HiPay and Mirakl. This software is based on the [Silex PHP micro-framework](http://silex.sensiolabs.org/) and integrates the [HiPay Wallet cash-out connector for Mirakl](https://github.com/hipay/hipay-wallet-cashout-mirakl) PHP library.
+This integration intends to facilitate cash-out operations between HiPay and Mirakl. This software is based on the [Silex PHP micro-framework](http://silex.sensiolabs.org/) and integrates the [HiPay Wallet cash-out connector for Mirakl][repo-lib] PHP library.
 
 # Stakeholders
 
@@ -15,8 +15,8 @@ This integration intends to facilitate cash-out operations between HiPay and Mir
 
 ## General
 
-- The config/parameters.yml file must be a YAML file with one top key named "parameters". A default example can be seen in the config/parameters.yml.dist file.
-- The parameters.yml file should not be committed or transmitted to any third party.
+- The `config/parameters.yml` file must be a YAML file with one top key named `parameters`. A default example can be seen in the `config/parameters.yml.dist` file.
+- The `parameters.yml` file should not be committed nor transmitted to any third party.
 
 ## System
 
@@ -36,9 +36,21 @@ This integration intends to facilitate cash-out operations between HiPay and Mir
 
 ## HiPay
 
-- Some operations require HiPay's assistance: please contact HiPay's Business IT Services       for technical support at [http://help.hipay.com](http://help.hipay.com).
+- Some operations require HiPay's assistance: please contact HiPay's Business IT Services for technical support on the [HiPay Support Center][hipay-help].
 - A HiPay Wallet account for the operator must be created beforehand. An email address that will not be used for another shop on the marketplace is required.
-- A good understanding of APIs for cash-out transactions may be useful: please refer to the HiPay Marketplace - APIs overview guide.
+- A good understanding of APIs for cash-out transactions may be useful: please refer to the *HiPay Marketplace - APIs overview* guide.
+
+## Sending merchants' documents to HiPay
+
+### Documents processing work flow
+When creating a HiPay Wallet account for a merchant, the HiPay Wallet integration for Mirakl downloads the marchant's documents (identity, ...) from Mirakl and uploads them to a server through (s)FTP. HiPay checks the FTP server at relagular interval, downloads the documents and attach them to the merchant's HiPay Wallet account. 
+
+### FTP server information
+Be aware that **HiPay does not provide FTP server** for such purpose. Therefore, **it's your responsibility to set up a FTP server** and provide HiPay with information on how to access it (protocol, hostname, username, password, etc.). **Once you have these information, please send them to HiPay's Business IT Services by submitting a ticket on the [HiPay Support Center][hipay-help]**.
 
 # Next step
 When you're done with this part, go to the next section: [[Installation]]
+
+[repo-lib]: https://github.com/hipay/hipay-wallet-cashout-mirakl-library
+
+[hipay-help]: http://help.hipay.com

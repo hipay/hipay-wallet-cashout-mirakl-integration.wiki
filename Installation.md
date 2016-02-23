@@ -1,5 +1,5 @@
 Before starting the installation, please read all instructions and make sure you've gone through the [[Prerequisite and recommendations]] section. 
-Be aware that **all relative paths are relative to the root of the installation**.
+Be aware that **all relative paths are relative to the root directory of the installation**.
 
 # App deployment
 
@@ -23,13 +23,15 @@ This section describes how to install the **HiPay Wallet cash-out integration fo
 	
 6. Create the project using the Composer's `create-project` command: 
 
-	`composer create-project hipay/mirakl-integration .` 
+	`composer create-project hipay/hipay-wallet-cashout-mirakl-integration .` 
 	
 	This step may take a few minutes to complete as the project and its dependecies are being downloaded and configured.
 
 During the installation, Composer will ask you to provide some parameters, including your HiPay Wallet account credentials, your Mirakl API credentials and FTP information. Please go to the [[Prerequisite and recommendations]] section if you need more information about these parameters.
 
 # HiPay cash-out notifications
+
+This section describes how to provide HiPay with information on how to reach your server in order to automatically inform your application upon transaction status update (for example when a withdrawal has been validated). HiPay notifies your application through HTTP requests.
 
 1. Configure your web server so that HiPay can reach the `web/index.php` through HTTP. This configuration is beyond the scope of the present guide and depends on the Web server software you rely on (Apache, Nginx, etc.).
 
@@ -41,11 +43,11 @@ During the installation, Composer will ask you to provide some parameters, inclu
 
 	`php bin/console orm:schema-tool:update --dump-sql --force`
 
-	This command will initialize the database with the correct tables. You should get this database schema:
+	This command will initialize the database with the needed tables. You should get this database schema:
 	
 	[[images/database.png]]
 
-2. To verify that your installation is correct, please go to the URL you sent to HiPay (example : `https://cashout.merchant-example.com/index.php`). A white page with "Hello World" should be displayed. If that's not the case, make sure that you properly configured the `parameters.yml` file and that all the information provided in it are correct.
+2. To verify that your software is properly installed and configured, please go to the URL you sent to HiPay (example : `https://cashout.merchant-example.com/index.php`). A white page with the "*Hello World*" text message should be displayed. If that's not the case, make sure that you properly configured the `parameters.yml` file and that all the information provided in it are correct.
 
 # Next step
 Once you app is properly installed, go to the next section: [[Usage]]
