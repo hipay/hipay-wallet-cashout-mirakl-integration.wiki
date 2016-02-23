@@ -6,9 +6,9 @@ The following table describes the data in `parameters.yml`. Of course, the user 
 
 | Name | Type | Default value | Description
 |------|:----:|:-------------:|------------
-| `mirakl.frontKey`     	    |  String       	                    |               	                                    | Mirakl API Shop key.Provided by Mirakl
-| `mirakl.shopKey`      	    | String	                          	  |               	                                    | Mirakl API Shop key.Provided by Mirakl
-| `mirakl.operatorKey` 	        | String  	                    |               	                                    | Mirakl API Operator key.Provided by Mirakl
+| `mirakl.frontKey`     	    |  String       	                    |               	                                    | Mirakl API Front key (provided by Mirakl)
+| `mirakl.shopKey`      	    | String	                          	  |               	                                    | Mirakl API Shop key (provided by Mirakl)
+| `mirakl.operatorKey` 	        | String  	                    |               	                                    | Mirakl API Operator key (provided by Mirakl)
 
 ## Mirakl cycles
 
@@ -112,5 +112,4 @@ Each string must be surrounded by {{ and }} to be replaced.
 | `date`          | Execution date of the operation                                         |
 | `dateTime`      | Execution date and time of the operation                                |
 | `time`          | Execution time of the operation                                         |
-
 
