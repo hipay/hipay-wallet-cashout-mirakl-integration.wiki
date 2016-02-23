@@ -6,7 +6,9 @@ Be aware that **all relative paths are relative to the root of the installation*
 This section describes how to install the **HiPay Wallet cash-out integration for Mirakl** using [Composer](https://getcomposer.org/), the PHP package manager. The software being installed is based on the [Silex PHP micro-framework](http://silex.sensiolabs.org/).
 
 1. Connect to your web server using SSH
-2. Go in your Web projects directory (example: `cd /var/www` or `cd /srv`).
+
+2. Go in your Web projects directory (example: `cd /var/www` or `cd /srv`)
+
 3. Create a directory for the project: 
 
 	`mkdir hipay_mirakl`
