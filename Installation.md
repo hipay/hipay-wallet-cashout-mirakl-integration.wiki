@@ -1,4 +1,4 @@
-Before starting the installation, please read all instructions. All relative paths are relative to the root of the installation.
+Before starting the installation, please read all instructions and make sure you've gone through the [[Prerequisite and recommendations]] section. All relative paths are relative to the root of the installation.
 
 # App deployment
 
