@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Disclaimer]]
 - [[Prerequisite and recommendations]]
 - [[Installation]]
