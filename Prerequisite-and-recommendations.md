@@ -40,4 +40,5 @@ This integration intends to facilitate cash-out operations between HiPay and Mir
 - A HiPay Wallet account for the operator must be created beforehand. An email address that will not be used for another shop on the marketplace is required.
 - A good understanding of APIs for cash-out transactions may be useful: please refer to the HiPay Marketplace - APIs overview guide.
 
-Go to the next part: [[Installation]]
+# Next step
+Go to the next section: [[Installation]]
