@@ -41,3 +41,6 @@ During the installation, Composer will ask you to provide some parameters, inclu
 	[[images/database.png]]
 
 2. To verify that your installation is correct, please go to the URL you sent to HiPay (example : `https://cashout.merchant-example.com/index.php`). A white page with "Hello World" should be displayed. If that's not the case, make sure that you properly configured the `parameters.yml` file and that all the information provided in it are correct.
+
+# Next step
+Once you app is properly installed, go to the next section: [[Usage]]
