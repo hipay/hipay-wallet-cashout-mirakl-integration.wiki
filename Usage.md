@@ -25,7 +25,7 @@ In some cases, the HiPay Wallet integration for Mirakl can encounter errors or i
 
 ### Command call
 
-	php bin/console vendor:process
+	$ php bin/console vendor:process
 
 ### Execution
 1. Retrieves the vendors from Mirakl.
@@ -59,7 +59,7 @@ This command should be run as often as the vendors update their data.
 
 ### Command call
 
-	php bin/console cashout:generate
+	$ php bin/console cashout:generate
 
 ### Execution
 1. Retrieves the *PAYMENT* transactions from Mirakl to get all the payment vouchers of the cycle.
@@ -91,7 +91,7 @@ This command should be run right after the payment cycle was made in Mirakl.
 
 ### Command call
 
-	php bin/console cashout:process
+	$ php bin/console cashout:process
 
 ### Execution
 1. Executes, on the HiPay Wallet platform, the transfer of operations in statuses *CREATED* and *TRANSFER_FAILED* dating from at least one day.
@@ -114,7 +114,7 @@ This command should be run when you have payments you want to transfer to your s
 
 ### Command call
 
-	bin/console vendor:wallet:list
+	$ php bin/console vendor:wallet:list
 
 ### Execution
 1. Retrieves the HiPay Wallet account information associated with a merchant group id (associated with an entity)
