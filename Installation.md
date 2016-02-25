@@ -8,24 +8,16 @@ This section describes how to install the **HiPay Wallet cash-out integration fo
 1. Connect to your web server using SSH
 
 2. Go in your Web projects directory (example: `$ cd /var/www` or `$ cd /srv`)
-
-3. Create a directory for the project: 
-
-	`$ mkdir hipay_mirakl`
 	
-4. Go in this directory: 
+5. Download and install Composer (if you haven't already done so): 
 
-	`$ cd hipay_mirakl`
-	
-5. Download Composer: 
-
-	`$ curl -sS https://getcomposer.org/installer | php`
+	`$ curl -sS https://getcomposer.org/installer | php -- --filename=composer -- --install-dir=/usr/local/bin`
 	
 6. Create the project using the Composer's `create-project` command: 
 
-	`$ composer create-project hipay/hipay-wallet-cashout-mirakl-integration .` 
+	`$ composer create-project hipay/hipay-wallet-cashout-mirakl-integration hipay_mirakl` 
 	
-	This step may take a few minutes to complete as the project and its dependecies are being downloaded and configured.
+	This step may take a few minutes to complete as the project and its dependencies are being downloaded and configured.
 
 During the installation, Composer will ask you to provide some parameters, including your HiPay Wallet account credentials, your Mirakl API credentials and FTP information. Please go to the [[Prerequisite and recommendations]] section if you need more information about these parameters.
 
@@ -39,9 +31,13 @@ This section describes how to provide HiPay with information on how to reach you
 
 # Initialization and final check
 
+Go in the project directory: 
+
+	$ cd hipay_mirakl
+
 Run the following command:
 
-`$ php bin/console orm:schema-tool:update --dump-sql --force`
+	$ php bin/console orm:schema-tool:update --dump-sql --force
 
 This command will initialize the database with the needed tables. You should get this database schema:
 	
