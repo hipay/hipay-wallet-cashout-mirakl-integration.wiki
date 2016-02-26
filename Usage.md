@@ -142,5 +142,5 @@ This command doesn’t have any option.
 |-----------|-----|----------|---------------------------------------|
 |hipayId  |Integer | Yes      |HiPay Wallet account ID used to retrieve the bank information status              |
 
-### Option
+### Options
 This command doesn’t have any option.
