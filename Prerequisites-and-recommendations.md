@@ -42,14 +42,14 @@ This integration intends to facilitate cash-out operations between HiPay and Mir
 
 ## Sending merchants' documents to HiPay
 
-### Documents processing work flow
-When creating a HiPay Wallet account for a merchant, the HiPay Wallet integration for Mirakl downloads the marchant's documents (identity, ...) from Mirakl and uploads them to a server through (s)FTP. HiPay checks the FTP server at relagular interval, downloads the documents and attach them to the merchant's HiPay Wallet account. 
+### Documents processing workflow
+When creating a HiPay Wallet account for a merchant, the HiPay Wallet integration for Mirakl downloads the merchant's documents (identity, etc.) from Mirakl and uploads them to a server through (s)FTP. HiPay checks the FTP server at regular intervals, downloads the documents and attaches them to the merchant's HiPay Wallet account. 
 
 ### FTP server information
-Be aware that **HiPay does not provide FTP server** for such purpose. Therefore, **it's your responsibility to set up a FTP server** and provide HiPay with information on how to access it (protocol, hostname, username, password, etc.). **Once you have these information, please send them to HiPay's Business IT Services by submitting a ticket on the [HiPay Support Center][hipay-help]**.
+Be aware that **HiPay does not provide any FTP server** for such a purpose. Therefore, **it's your responsibility to set up a FTP server** and provide HiPay with information on how to access it (protocol, hostname, username, password, etc.). **Once you have these pieces of information, please send them to HiPay's Business IT Services by submitting a ticket on the [HiPay Support Center][hipay-help]**.
 
 # Next step
-When you're done with this part, go to the next section: [[Installation]]
+When you're done with this part, go to the next section: [[Installation]].
 
 [repo-lib]: https://github.com/hipay/hipay-wallet-cashout-mirakl-library
 
