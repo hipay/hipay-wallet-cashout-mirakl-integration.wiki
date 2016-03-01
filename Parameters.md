@@ -1,6 +1,6 @@
 The following table describes the data in `parameters.yml`. The user you run the commands with should have write access to all the paths you use in this file.
 
-# Parameters categories
+# Parameter categories
 
 ## Mirakl web service
 
