@@ -49,7 +49,7 @@ The following table describes the data in `parameters.yml`. The user you run the
 |------|:----:|:-------------:|------------
 | `label.public`                | String	                    |Public {{miraklId}} – {{hipayId}} - {{cycleDate}}    | Public label for HiPay transfers. Please see hereafter for more details.
 | `label.private`               | String	                    |Private {{miraklId}} – {{hipayId}} - {{cycleDate}}   | Private label for HiPay transfers. Please see hereafter for more details.
-| `label.withdraw`              | String	                    |Withdraw {{miraklId}} – {{hipayId}} - {{cycleDate}}  | Withdrawal label for HiPay withdrawal. Please see hereafter for more details.
+| `label.withdraw`              | String	                    |Withdraw {{miraklId}} – {{hipayId}} - {{cycleDate}}  | Withdrawal label for HiPay withdrawals. Please see hereafter for more details.
 
 
 ## FTP
