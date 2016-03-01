@@ -42,7 +42,7 @@ This integration intends to facilitate cash-out operations between HiPay and Mir
 
 ## Sending merchants' documents to HiPay
 
-### Documents processing workflow
+### Document processing workflow
 When creating a HiPay Wallet account for a merchant, the HiPay Wallet integration for Mirakl downloads the merchant's documents (identity, etc.) from Mirakl and uploads them to a server through (s)FTP. HiPay checks the FTP server at regular intervals, downloads the documents and attaches them to the merchant's HiPay Wallet account. 
 
 ### FTP server information
