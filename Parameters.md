@@ -7,7 +7,6 @@ The following table describes the data in `parameters.yml`. The user you run the
 | Name | Type | Default value | Description
 |------|:----:|:-------------:|------------
 | `mirakl.frontKey`     	    |  String       	                    |               	                                    | Mirakl API Front key (provided by Mirakl)
-| `mirakl.shopKey`      	    | String	                          	  |               	                                    | Mirakl API Shop key (provided by Mirakl)
 | `mirakl.operatorKey` 	        | String  	                    |               	                                    | Mirakl API Operator key (provided by Mirakl)
 
 ## Mirakl cycles
@@ -51,18 +50,6 @@ The following table describes the data in `parameters.yml`. The user you run the
 | `label.private`               | String	                    |Private {{miraklId}} – {{hipayId}} - {{cycleDate}}   | Private label for HiPay transfers. Please see hereafter for more details.
 | `label.withdraw`              | String	                    |Withdraw {{miraklId}} – {{hipayId}} - {{cycleDate}}  | Withdrawal label for HiPay withdraw. Please see hereafter for more details.
 
-
-## FTP
-
-| Name | Type | Default value | Description
-|------|:----:|:-------------:|------------
-| `ftp.host`                    | String	                    |               	                                    | FTP hostname
-| `ftp.username`                | String	                    |               	                                    | FTP username
-| `ftp.password`                | String	                    |               	                                    | FTP password
-| `ftp.port`                    | Integer	                    |21               	                                | FTP port
-| `ftp.connectionType`          | String	                    |ftp               	                                | FTP connection type. Expects ftp, sftp, ftps or local
-| `ftp.timeout`                 | Integer	                    |90               	                                | FTP timeout
-| `ftp.passive`                 | Boolean	                    |false               	                                | Enables FTP passive mode
 ## Database
 
 | Name | Type | Default value | Description
@@ -91,8 +78,7 @@ The following table describes the data in `parameters.yml`. The user you run the
 | Name | Type | Default value | Description
 |------|:----:|:-------------:|------------
 | `debug`                       | Boolean	                    |false               	                                | Activates Debug mode
-| `default.zip.path`            | String	                    |/tmp/documents.zip               	                | Default path to save the downloaded zip file
-| `default.ftp.path`            | String	                    |/               	                                    | Default path to the folder containing the shops’ documents on the remote server
+| `default.tmp.path`            | String	                    | /tmp              	                | Default path to save the downloaded zip file
 | `log.file.path`               | String	                    |/var/log/hipay.log               	                | Path to the log file
 
 # Labels

@@ -1,4 +1,5 @@
-Before starting the installation, please read all instructions and make sure you've gone through the [[Prerequisite and recommendations]] section. 
+Before starting the installation, please read all instructions and make sure you've gone through the [[Prerequisite and recommendations]] and [[Mirakl account configuration]] sections. 
+
 Be aware that **all relative paths are relative to the root directory of the installation**.
 
 # App deployment
@@ -27,7 +28,7 @@ This section describes how to install the **HiPay Wallet cash-out integration fo
 	
 	This step may take a few minutes to complete as the project and its dependecies are being downloaded and configured.
 
-During the installation, Composer will ask you to provide some parameters, including your HiPay Wallet account credentials, your Mirakl API credentials and FTP information. Please go to the [[Prerequisite and recommendations]] section if you need more information about these parameters.
+During the installation, Composer will ask you to provide some parameters, including your HiPay Wallet account credentials and your Mirakl API credentials. Please go to the [[Prerequisite and recommendations]] section if you need more information about these parameters.
 
 # HiPay cash-out notifications
 

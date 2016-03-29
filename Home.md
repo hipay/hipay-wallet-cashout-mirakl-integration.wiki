@@ -11,6 +11,7 @@ This integration is a standalone application software that will, once set up, ha
 ## Table of contents
 1. [[Disclaimer]]
 2. [[Prerequisite and recommendations]]
+3. [[Mirakl account configuration]]
 3. [[Installation]]
 4. [[Usage]]
 5. [[Parameters]]

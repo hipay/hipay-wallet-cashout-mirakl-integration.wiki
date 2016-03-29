@@ -31,9 +31,7 @@ In some cases, the HiPay Wallet integration for Mirakl can encounter errors or i
 1. Retrieves the vendors from Mirakl.
 2. Saves the vendors: creates the HiPay Wallet account, if not already created, or gets the HiPay Wallet account number from HiPay.
 3. Validates them.
-4. Transfers the KYC files from Mirakl to the FTP server set in the configuration.
-There is no check for the presence of the files before the transfer, if a file already exists on the FTP server with the same name, it will be erased.
-Therefore, you should empty this FTP every now and then. If there is a problem, the command will halt its execution.
+4. Transfers the KYC files from Mirakl to the HiPay Wallet platform
 5. Adds the bank information on the HiPay Wallet account if not already done or checks HiPay’s bank information against the data from Mirakl to make sure they match.
 If these are not the same, an error notification is sent.
 
@@ -46,8 +44,7 @@ If these are not the same, an error notification is sent.
 
 |Name       |Type     | Description                           |
 |-----------|---------|---------------------------------------|
-|zipPath    |String   |Path where the zip containing the documents should be saved
-|ftpPath    |String   |Path on the FTP where the KYC files should be transferred
+|tmpPath    |String   | Path where the documents should be saved temporarily before being sent to HiPay Wallet
 
 ### Cron example
 Below is an example of how your cron job may be configured. Replace `path/to/bin/console` by the proper path to the `console` file.
