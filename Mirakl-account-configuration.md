@@ -1,4 +1,4 @@
-Before starting the installation, please read all instructions and make sure you've gone through the [[Prerequisite and recommendations]] section.
+Before starting the installation, please read all instructions and make sure you've gone through the [[Prerequisites and recommendations]] section.
  
 # Preamble
 
