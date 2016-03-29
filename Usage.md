@@ -12,7 +12,7 @@ There are 3 main commands that need to be run automatically by relying on *cron*
 
 There are also two debug commands that do not need to be run using a *cron* job:
 
-- [Listing Wallet accounts](#listing-wallet-accounts)
+- [Listing Wallet accounts](#listing-of-wallet-accounts)
 - [Getting bank information](#getting-bank-information)
 
 # Notifications
