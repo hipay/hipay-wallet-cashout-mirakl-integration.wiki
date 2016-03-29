@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Disclaimer]]
-- [[Prerequisite and recommendations]]
+- [[Prerequisites and recommendations]]
 - [[Installation]]
 - [[Usage]]
 - [[Parameters]]
