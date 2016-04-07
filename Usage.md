@@ -35,10 +35,16 @@ In some cases, the HiPay Wallet integration for Mirakl can encounter errors or i
 5. Adds the bank information on the HiPay Wallet account if not already done or checks HiPay’s bank information against the data from Mirakl to make sure they match.
 If these are not the same, an error notification is sent.
 
+**Once the HiPay Wallet cash-out integration for Mirakl is installed, you may call this method without the `lastUpdate` argument**, just as below:
+
+	$ php bin/console vendor:process
+
+This will make the command retrieve all shops of your Mirakl instance and will synchronize all of them into the connector and into HiPay Wallet. Then, the command may be run regularly with the `lastUpdate` parameter in order to retrieve only te new shops or the recently updated ones (see the cron example).
+
 ### Argument
 |Name       |Type | Required | Description                           |
 |-----------|-----|----------|---------------------------------------|
-|lastUpdate |Date |No         |Date of the last update of Mirakl shops
+|lastUpdate |Date |No         |Date of the last update of Mirakl shops. If not provided, all shops will be retrieved.
 
 ### Options
 
@@ -50,7 +56,10 @@ If these are not the same, an error notification is sent.
 Please see below an example of how your cron job may be configured. Replace `path/to/bin/console` by the proper path to the `console` file.
 This command should be run as often as the vendors update their data. 
 
-	0 0 */7 * * php path/to/bin/console vendor:process `date +%Y-%m-%d`
+	0 0 */6 * * php path/to/bin/console vendor:process "24 hour ago"
+
+In this cron example, the command will run every 6 hours, retrieving the shops which have been updated in the last 24 hours. 
+Retrieving the shops updated in the last 24 hours instead of the last 6 hours allows to handle some rare issues, for example in case the command would have failed once because of a network issue disallowing it from reaching Mirakl or HiPay. In such a case, the shops would be synchronized at the next command call.
 
 ## Cash-out generation
 
