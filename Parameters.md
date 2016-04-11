@@ -60,18 +60,42 @@ The following table describes the data in `parameters.yml`. The user you run the
 | `db.password`                 | String	                    |               	                                    | DB password
 | `db.name`                     | String	                    |               	                                    | DB name
 | `db.port`                     | Integer	                    |               	                                    | DB port
+
 ## Email
 
 | Name | Type | Default value | Description
 |------|:----:|:-------------:|------------
 | `mail.host`                   | String	                    |               	                                    | SMTP server hostname
 | `mail.port`                   | Integer	                    |               	                                    | SMTP server port
-| `mail.security`               | String	                    |               	                                    | SMTP server security
+| `mail.security`               | String	                    |               	                                    | SMTP server security. See [below](#e-mail-security) for more information. 
 | `mail.username`               | String	                    |               	                                    | SMTP server username
 | `mail.password`               | String	                    |               	                                    | SMTP server password
 | `mail.subject`                | String	                    |               	                                    | Mail subject
 | `mail.to`                     | String or array of strings	    |               	                                    | Mail recipients for various notifications (notably error notifications)
 | `mail.from`                   | String or array of strings	    |               	                                    | Mail senders
+
+### E-mail security
+
+The e-mail security parameter can be `null` or another transport wrapper. As pointed out in the [Swift Mailer documentation](http://swiftmailer.org/docs/sending.html#encrypted-smtp), your PHP installation must have appropriate OpenSSL transports wrappers in order to use values such as `tls` or `ssl`. In order to check if TLS or SSL are available, run this command:
+
+       $ php -r "var_export(stream_get_transports());"
+
+You should get something like this:
+
+```
+root@ab19320254c7:/var/www/html# php -r "var_export(stream_get_transports());"
+array (
+  0 => 'tcp',
+  1 => 'udp',
+  2 => 'unix',
+  3 => 'udg',
+  4 => 'ssl',
+  5 => 'sslv3',
+  6 => 'tls',
+)
+````
+
+You can either provide the `tls` or `ssl` values for the `mail.security` parameter if they are present in the list.
 
 ## Miscellaneous
 
@@ -98,4 +122,3 @@ Each string must be surrounded by {{ and }} to be replaced.
 | `date`          | Execution date of the operation                                         |
 | `dateTime`      | Execution date and time of the operation                                |
 | `time`          | Execution time of the operation                                         |
-
