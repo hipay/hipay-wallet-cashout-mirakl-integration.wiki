@@ -26,16 +26,19 @@ You need to provide the following list of document types by clicking on *Add a d
 | Proof of registration number (individuals only) | `SOLE_MAN_BUS_PROOF_OF_REG_NUMBER` |  
 | Proof of tax status (individuals only) | `SOLE_MAN_BUS_PROOF_OF_TAX_STATUS` |  
 
-You can set whatever you want in the description field. In any case, the codes should be exactly as displayed in the table.
+You can set whatever you want in the description field. In any case, **the codes must be exactly as displayed in the table**.
 
 You should get something like this once you added all the document types:
 
-![alt text](images/mirakl_document_types.png "Mirakl Document Types")
+![alt text](images/mirakl_document_types_all.png "Mirakl Document Types")
 
 Then, you will need to upload the documents on each of the shop pages.
 
 Note: when uploading your files (on a shop page), **only upload files corresponding to the type of your shop**. For example, if the shop is managed by an individual, you can only upload the "individuals only" documents as well as the proof of bank account document, but not the documents flagged as "legal entities only".
-If your marketplace only have legal entity business shops and no shops held by individuals (most probable scenario), **you may not add the document types flagged as "individuals" because you will never need to upload such type of documents**.
+
+If your marketplace only have legal entity business shops and no shops held by individuals (most probable scenario), **you may not add the document types flagged as "individuals" because you would never need to upload such types of documents**. In such a case, your Mirakl back office configuration would look like:
+
+![alt text](images/mirakl_document_types_legal_only.png "Mirakl Document Types")
 
 # Next step
 Once you app is properly installed, go to the next section: [[Installation]]
