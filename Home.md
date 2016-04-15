@@ -14,6 +14,7 @@ This integration is a standalone application software that will, once set up, ha
 3. [[Mirakl account configuration]]
 4. [[Installation]]
 5. [[Usage]]
-6. [[Parameters]]
+6. [[Update]]
+7. [[Parameters]]
 
 [repo-lib]: https://github.com/hipay/hipay-wallet-cashout-mirakl-library

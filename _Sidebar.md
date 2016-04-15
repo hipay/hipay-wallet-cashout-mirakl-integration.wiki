@@ -4,4 +4,5 @@
 - [[Mirakl account configuration]]
 - [[Installation]]
 - [[Usage]]
+- [[Update]]
 - [[Parameters]]
