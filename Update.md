@@ -6,7 +6,7 @@ This section is useful if you already have the HiPay Wallet cash-out integration
 
 Go in the root directory of the project (where `composer.json` is) and type the following command:
 
-	$ composer update "hipay/hipay-wallet-cashout-mirakl-integration" "hipay/hipay-wallet-cashout-mirakl-library"
+	$ composer update "hipay/hipay-wallet-cashout-mirakl-integration"
 
 This will install the new version of the HiPay Wallet cash-out integration for Mirakl and its core library.
 
