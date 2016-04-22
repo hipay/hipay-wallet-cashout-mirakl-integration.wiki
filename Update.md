@@ -15,7 +15,7 @@ The output should look like:
 ```
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
-  - Removing hipay/hipay-wallet-cashout-mirakl-library (2.0.0)
-  - Installing hipay/hipay-wallet-cashout-mirakl-library (2.0.1)
-    Downloading: 100%  
+Updating dependencies (including require-dev)
+  - Updating hipay/hipay-wallet-cashout-mirakl-library (2.0.1 => 2.0.2)
+    Checking out 2f7f50131839e6c568b9a903ba7e31c6c5fc8847
 ```
