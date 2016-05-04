@@ -23,7 +23,7 @@ Updating dependencies (including require-dev)
     Checking out 2f7f50131839e6c568b9a903ba7e31c6c5fc8847
 ```
 
-# Full project update procedure (common use case)
+# Full project update procedure
 
 ## 1. Backup
 
