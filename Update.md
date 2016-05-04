@@ -65,7 +65,7 @@ First, fetch the new tags available:
 
 Then, figure out the version number to which you want to upgrade. Check out the [releases page](https://github.com/hipay/hipay-wallet-cashout-mirakl-integration/releases) for more information. 
 
-When upgrading to a major version (example: from v1.x.x to v2.x.x), make sure that you know the upgrading details. Do not hesitate to contact HiPay's Business IT Services on our [Support Center](http://help.hipay.com/) if you need details. You can check the version of your installation by typing `cat composer.json | grep version`. You should get an output similar to: 
+**When upgrading to a major version (example: from v1.x.x to v2.x.x), make sure that you know the upgrading details.** Do not hesitate to contact HiPay's Business IT Services on our [Support Center](http://help.hipay.com/) if you need details. You can check the version of your installation by typing `cat composer.json | grep version`. You should get an output similar to: 
 > "version": "2.0.3",
 
 When you figured out the version number to which you want to upgrade, type the following command, **replacing xxx by the version number**:
