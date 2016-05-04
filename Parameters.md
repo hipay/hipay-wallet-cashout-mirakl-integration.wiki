@@ -104,6 +104,7 @@ You can either provide the `tls` or `ssl` values for the `mail.security` paramet
 | `debug`                       | Boolean	                    |false               	                                | Activates Debug mode
 | `default.tmp.path`            | String	                    | /tmp              	                | Default path to save the downloaded zip file
 | `log.file.path`               | String	                    |/var/log/hipay.log               	                | Path to the log file
+| `cashout.transactionFilterRegex`               | String	                    | null | Used to filter cash-out transactions. Let it `null` if you don't know what to do with it.
 
 # Labels
 
