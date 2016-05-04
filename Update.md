@@ -80,7 +80,7 @@ Finally, install the dependencies using Composer:
 
 	$ composer install
 	
-If new parameters were added into the project, you may be asked to provide values for them.
+If new parameters were added into the project, you will be asked to provide values for them.
 
 You may check if the upgrade was successful by trying a simple command, for example: 
 
