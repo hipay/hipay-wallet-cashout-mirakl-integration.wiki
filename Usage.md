@@ -115,7 +115,7 @@ Please see below an example of how your *cron* job may be configured. Replace `p
 
 This command should be run when you have payments you want to transfer to your sellers. Basically, after completion of the `cashout:generate` command. Moreover, this command also handles the operations in error. For example, if an operation failed because the HiPay Wallet account was not identified at that time, the operation processing should be retried later. Therefore, **it's a good practice to run this command once per day**. In that case, this command will be run after the `cashout:generate` command and will also be run any other day in the month, in case operations would be in error.
 
-	0 3 * * * path/to/bin/console cashout:process
+	0 2 * * * path/to/bin/console cashout:process
 
 ## Listing of Wallet accounts
 
